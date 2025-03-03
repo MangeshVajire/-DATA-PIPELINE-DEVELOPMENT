@@ -6,6 +6,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 
+import utils.transport
+import utils.session
 class OptimizationDataPipeline:
     def __init__(self):
         self.numerical_features = None
